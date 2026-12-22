@@ -78,7 +78,8 @@ namespace Microsoft.Xna.Framework.GamerServices
 			textInputDismissed = Callback<GamepadTextInputDismissed_t>.Create(Guide.OnTextInputDismissed);
 			lobbyJoinRequested = Callback<GameLobbyJoinRequested_t>.Create(Net.NetworkSession.OnInviteAccepted);
 
-			SteamUserStats.RequestCurrentStats();
+			// This was removed in recent Steamworks SDKs
+			// SteamUserStats.RequestCurrentStats();
 
 			List<SignedInGamer> startGamers = new List<SignedInGamer>(1);
 			startGamers.Add(new SignedInGamer(
